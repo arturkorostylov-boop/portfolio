@@ -1,7 +1,150 @@
-
 .space-grotesk {
-  font-family: "Space Grotesk", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+ul {
+    padding-left: none;
+    list-style: none;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    padding: 0;
+    border: none;
+
+}
+
+
+.container {
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body {
+    background-color: #151515;
+    color: #fff;
+}
+
+header {
+    /* background-color: #ec0b0b; */
+    min-height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    p {
+        font-weight: 700;
+        font-size: 32px;
+        line-height: 32px;
+        letter-spacing: -0.4px;
+        color: #FFFFFF;
+
+    }
+
+}
+
+section.hero {
+    /* background-color: #9504ac; */
+    padding-bottom: 220px;
+    border-bottom: 1px solid #fff;
+
+
+    h1 {
+        font-weight: 700;
+        font-size: 88px;
+        line-height: 88px;
+        letter-spacing: -2.5px;
+        color: #FFFFFF;
+        width: 706px;
+        margin-bottom: 37px;
+
+        span {
+            text-decoration-line: underline;
+            text-decoration-color: #4EE1A0;
+        }
+
+    }
+
+    p {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        color: #D9D9D9;
+        width: 445px;
+        margin-bottom: 66px;
+    }
+
+    a {
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 2.3px;
+        text-transform: uppercase;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #4EE1A0;
+        transition: color 0.5s ease-in-out;
+
+    }
+
+    a:hover {
+        color: #4EE1A0;
+    }
+
+}
+
+section.skills {
+    padding-top: 72px;
+    margin-bottom: 140px;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    row-gap: 58px;
+
+    article {
+        width: 345px;
+
+        h2 {
+            margin-bottom: 14px;
+            font-weight: 700;
+            font-size: 48px;
+            line-height: 56px;
+            letter-spacing: -1.5px;
+
+        }
+
+        p {
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 28px;
+            color: #D9D9D9;
+
+        }
+
+    }
 }
